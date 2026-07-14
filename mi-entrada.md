@@ -17,3 +17,5 @@ Aprendí que el peso de las imágenes afecta muchísimo el rendimiento. Ahora si
 
 ## 5. Reflexión sobre Feedback
 Le mostré la web a mi hermana y me dijo que en su celu viejo seguía lenta. Gracias a eso implementé el lazy loading y mejoró un montón.
+
+*Enlace a este commit*: https://github.com/barrientosenzo06-ui/blog-tecnico-enzo-barrientos/commit/9a9829731a2684a15f87e3de919ccd8a581648a32
